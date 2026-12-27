@@ -1,0 +1,7 @@
+{
+  "engine_weak": "O motor está danificado e tem menos potência.",
+  "engine_critical": "O motor está muito danificado: pouca potência e pode apagar. Mande consertar o carro.",
+  "engine_stalled": "O motor apagou. Ele volta a ligar em alguns segundos.",
+  "tyre_burst": "Um pneu estourou.",
+  "steering_bent": "A direção está torta. O carro puxa para um lado."
+}

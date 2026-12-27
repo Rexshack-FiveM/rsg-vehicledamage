@@ -1,0 +1,7 @@
+{
+  "engine_weak": "Le moteur est endommagé et a moins de puissance.",
+  "engine_critical": "Le moteur est gravement endommagé : peu de puissance, et il peut se couper. Faites réparer la voiture.",
+  "engine_stalled": "Le moteur a calé. Il redémarre dans quelques secondes.",
+  "tyre_burst": "Un pneu a éclaté.",
+  "steering_bent": "La direction est faussée. La voiture tire d'un côté."
+}

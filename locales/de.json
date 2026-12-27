@@ -1,0 +1,7 @@
+{
+  "engine_weak": "Der Motor ist beschädigt und hat weniger Leistung.",
+  "engine_critical": "Der Motor ist schwer beschädigt: wenig Leistung, und er kann ausgehen. Lass das Auto reparieren.",
+  "engine_stalled": "Der Motor ist abgestorben. Er springt in ein paar Sekunden wieder an.",
+  "tyre_burst": "Ein Reifen ist geplatzt.",
+  "steering_bent": "Die Lenkung ist verzogen. Das Auto zieht zu einer Seite."
+}

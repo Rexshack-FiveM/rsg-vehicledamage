@@ -1,0 +1,7 @@
+{
+  "engine_weak": "Motorul este avariat și are mai puțină putere.",
+  "engine_critical": "Motorul este grav avariat: are puțină putere și se poate opri. Repară mașina.",
+  "engine_stalled": "Motorul s-a oprit. Pornește din nou în câteva secunde.",
+  "tyre_burst": "O anvelopă a explodat.",
+  "steering_bent": "Direcția este strâmbă. Mașina trage într-o parte."
+}

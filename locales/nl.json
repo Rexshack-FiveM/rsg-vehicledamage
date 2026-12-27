@@ -1,0 +1,7 @@
+{
+  "engine_weak": "De motor is beschadigd en heeft minder vermogen.",
+  "engine_critical": "De motor is zwaar beschadigd: weinig vermogen en hij kan afslaan. Laat de auto repareren.",
+  "engine_stalled": "De motor is afgeslagen. Hij start over een paar seconden weer.",
+  "tyre_burst": "Er is een band geklapt.",
+  "steering_bent": "De besturing is krom. De auto trekt naar één kant."
+}

@@ -1,0 +1,7 @@
+{
+  "engine_weak": "The engine is damaged and has less power.",
+  "engine_critical": "The engine is badly damaged: little power, and it can cut out. Have the car repaired.",
+  "engine_stalled": "The engine stalled. It starts again in a few seconds.",
+  "tyre_burst": "A tyre burst.",
+  "steering_bent": "The steering is bent. The car pulls to one side."
+}

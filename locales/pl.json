@@ -1,0 +1,7 @@
+{
+  "engine_weak": "Silnik jest uszkodzony i ma mniejszą moc.",
+  "engine_critical": "Silnik jest poważnie uszkodzony: ma mało mocy i może gasnąć. Oddaj auto do naprawy.",
+  "engine_stalled": "Silnik zgasł. Uruchomi się ponownie za kilka sekund.",
+  "tyre_burst": "Pękła opona.",
+  "steering_bent": "Układ kierowniczy jest skrzywiony. Auto ściąga na bok."
+}
